@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.erikedits.tailwind.mixin.detail",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "com.erikedits.tailwind.mixin.TailwindMixinPlugin",
+  "client": [
+    "EntityRendererMixin",
+    "ItemStateOwnerMixin",
+    "LevelRendererMixin",
+    "LivingEntityRendererMixin",
+    "RenderLayerMixin",
+    "VillagerProfessionLayerMixin",
+    "compat_entityculling.CulledNameTagMixin",
+    "no_sodium.BufferSourceSortMixin",
+    "no_sodium.MeshDataMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

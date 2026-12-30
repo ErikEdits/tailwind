@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.erikedits.tailwind.mixin.items",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "com.erikedits.tailwind.mixin.TailwindMixinPlugin",
+  "client": [
+    "BlockModelWrapperMixin",
+    "ItemEntityRendererMixin",
+    "ItemCutoutBatchMixin",
+    "ItemFrameRendererMixin",
+    "ItemRendererGlintMixin",
+    "RenderBuffersMixin",
+    "VertexConsumerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

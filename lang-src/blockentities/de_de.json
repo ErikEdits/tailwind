@@ -1,0 +1,48 @@
+{
+  "tailwind.group.be_distance": "Blockobjekt-Entfernungen",
+  "tailwind.group.be_culling": "Blockobjekte ausblenden",
+
+  "tailwind.option.blockEntities.storageDistance": "Truhen und Shulker-Kisten",
+  "tailwind.option.blockEntities.storageDistance.tooltip": "Truhen, Redstone-, Ender- und Kupfertruhen und Shulker-Kisten, die weiter weg sind, werden nicht gezeichnet.\nVanilla zeichnet sie bis 64 Blöcke.\nKostet nichts. Bringt am meisten in großen Lagerräumen.",
+  "tailwind.option.blockEntities.storageDistance.special": "Vanilla (64)",
+
+  "tailwind.option.blockEntities.signDistance": "Schilder",
+  "tailwind.option.blockEntities.signDistance.tooltip": "Wand-, Steh- und Hängeschilder, die weiter weg sind, werden gar nicht gezeichnet.\nVanilla zeichnet sie bis 64 Blöcke.",
+  "tailwind.option.blockEntities.signDistance.special": "Vanilla (64)",
+
+  "tailwind.option.blockEntities.signTextDistance": "Schildtext",
+  "tailwind.option.blockEntities.signTextDistance.tooltip": "Ab dieser Entfernung werden Schilder ohne Text gezeichnet. Der Text ist der teure Teil eines Schilds, und weiter weg sind die Buchstaben nur noch ein, zwei Pixel hoch.\nDie Rückseite eines Schilds wird nie gezeichnet, solange du auf die Vorderseite schaust (sie ist sowieso verdeckt), und leere Zeilen werden übersprungen.",
+  "tailwind.option.blockEntities.signTextDistance.special": "Vanilla (64)",
+
+  "tailwind.option.blockEntities.bannerDistance": "Banner",
+  "tailwind.option.blockEntities.bannerDistance.tooltip": "Banner, die weiter weg sind, werden nicht gezeichnet. Jede Musterschicht wird einzeln gezeichnet, gemusterte Banner kosten also viel.\nVanilla zeichnet sie bis 64 Blöcke.",
+  "tailwind.option.blockEntities.bannerDistance.special": "Vanilla (64)",
+
+  "tailwind.option.blockEntities.headDistance": "Köpfe",
+  "tailwind.option.blockEntities.headDistance.tooltip": "Mob- und Spielerköpfe, die weiter weg sind, werden nicht gezeichnet.\nVanilla zeichnet sie bis 64 Blöcke.",
+  "tailwind.option.blockEntities.headDistance.special": "Vanilla (64)",
+
+  "tailwind.option.blockEntities.bedDistance": "Betten",
+  "tailwind.option.blockEntities.bedDistance.tooltip": "Betten, die weiter weg sind, werden nicht gezeichnet (Dorfbewohner-Zuchten, Eisenfarmen).\nVanilla zeichnet sie bis 64 Blöcke.",
+  "tailwind.option.blockEntities.bedDistance.special": "Vanilla (64)",
+
+  "tailwind.option.blockEntities.spawnerDistance": "Mob im Spawner",
+  "tailwind.option.blockEntities.spawnerDistance.tooltip": "Der kleine, sich drehende Mob in Spawnern und Prüfungsspawnern (und der Gegenstand in Tresoren) wird weiter weg nicht gezeichnet. Der Käfig selbst ist ein normaler Block und bleibt.\nDer Mob wird wie ein echter Mob gezeichnet und kostet genauso viel.",
+  "tailwind.option.blockEntities.spawnerDistance.special": "Vanilla (64)",
+
+  "tailwind.option.blockEntities.decorationDistance": "Dekoration",
+  "tailwind.option.blockEntities.decorationDistance.tooltip": "Glocken, Lesepulte, Bücher auf Zaubertischen, Gegenstände auf Lagerfeuern und Regalen, verzierte Krüge, seltsamer Sand und Kies und Kupfergolem-Statuen, die weiter weg sind, werden nicht gezeichnet.\nVanilla zeichnet sie bis 64 Blöcke.",
+  "tailwind.option.blockEntities.decorationDistance.special": "Vanilla (64)",
+
+  "tailwind.option.blockEntities.conduitDistance": "Aquisatoren",
+  "tailwind.option.blockEntities.conduitDistance.tooltip": "Aquisatoren, die weiter weg sind, werden nicht gezeichnet. Leuchtfeuerstrahlen, Endportale und Endtransitportale bleiben immer unverändert.",
+  "tailwind.option.blockEntities.conduitDistance.special": "Vanilla (64)",
+
+  "tailwind.option.blockEntities.frustumCulling": "Blockobjekte außerhalb des Bildes weglassen",
+  "tailwind.option.blockEntities.frustumCulling.tooltip": "Truhen, Schilder, Banner und Ähnliches außerhalb des Bildschirms werden nicht gezeichnet. Vanilla prüft nur ganze 16x16x16-Chunkabschnitte, ein Abschnitt am Bildrand zeichnet also alles darin.\nNicht aktiv, wenn EntityCulling installiert ist (das macht dasselbe) oder ein Iris-Shaderpaket läuft (wegen der Schatten).",
+
+  "tailwind.stat.blockentities.distance_skipped": "Blockobjekte weggelassen (Entfernung)",
+  "tailwind.stat.blockentities.frustum_skipped": "Blockobjekte weggelassen (außerhalb des Bildes)",
+  "tailwind.stat.blockentities.sign_text_skipped": "Schilder ohne Text gezeichnet",
+  "tailwind.stat.blockentities.sign_back_skipped": "Verdeckte Schildseiten weggelassen"
+}

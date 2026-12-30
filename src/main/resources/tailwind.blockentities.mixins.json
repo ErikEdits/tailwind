@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.erikedits.tailwind.mixin.blockentities",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "com.erikedits.tailwind.mixin.TailwindMixinPlugin",
+  "client": [
+    "AbstractSignRendererMixin",
+    "BlockEntityTypeMixin",
+    "FrustumAccessor",
+    "LevelRendererFrustumMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

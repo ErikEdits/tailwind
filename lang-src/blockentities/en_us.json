@@ -1,0 +1,48 @@
+{
+  "tailwind.group.be_distance": "Block entity distances",
+  "tailwind.group.be_culling": "Block entity culling",
+
+  "tailwind.option.blockEntities.storageDistance": "Chests and shulker boxes",
+  "tailwind.option.blockEntities.storageDistance.tooltip": "Chests, trapped, ender and copper chests and shulker boxes further away than this are not drawn.\nVanilla draws them up to 64 blocks.\nCost: none. Saves the most in big storage rooms.",
+  "tailwind.option.blockEntities.storageDistance.special": "Vanilla (64)",
+
+  "tailwind.option.blockEntities.signDistance": "Signs",
+  "tailwind.option.blockEntities.signDistance.tooltip": "Wall, standing and hanging signs further away than this are not drawn at all.\nVanilla draws them up to 64 blocks.",
+  "tailwind.option.blockEntities.signDistance.special": "Vanilla (64)",
+
+  "tailwind.option.blockEntities.signTextDistance": "Sign text",
+  "tailwind.option.blockEntities.signTextDistance.tooltip": "Beyond this distance signs are drawn without their text. The text is the expensive part of a sign, and further away the letters are only a pixel or two high.\nThe back of a sign is never drawn while you look at its front (it is hidden anyway), and empty lines are skipped.",
+  "tailwind.option.blockEntities.signTextDistance.special": "Vanilla (64)",
+
+  "tailwind.option.blockEntities.bannerDistance": "Banners",
+  "tailwind.option.blockEntities.bannerDistance.tooltip": "Banners further away than this are not drawn. Every pattern layer of a banner is drawn separately, so patterned banners cost a lot.\nVanilla draws them up to 64 blocks.",
+  "tailwind.option.blockEntities.bannerDistance.special": "Vanilla (64)",
+
+  "tailwind.option.blockEntities.headDistance": "Heads",
+  "tailwind.option.blockEntities.headDistance.tooltip": "Mob and player heads further away than this are not drawn.\nVanilla draws them up to 64 blocks.",
+  "tailwind.option.blockEntities.headDistance.special": "Vanilla (64)",
+
+  "tailwind.option.blockEntities.bedDistance": "Beds",
+  "tailwind.option.blockEntities.bedDistance.tooltip": "Beds further away than this are not drawn (villager breeders, iron farms).\nVanilla draws them up to 64 blocks.",
+  "tailwind.option.blockEntities.bedDistance.special": "Vanilla (64)",
+
+  "tailwind.option.blockEntities.spawnerDistance": "Mob in spawners",
+  "tailwind.option.blockEntities.spawnerDistance.tooltip": "The small spinning mob inside spawners and trial spawners (and the item in vaults) is not drawn further away than this. The cage itself is a normal block and stays.\nThe mob is drawn like a real mob, so it costs as much as one.",
+  "tailwind.option.blockEntities.spawnerDistance.special": "Vanilla (64)",
+
+  "tailwind.option.blockEntities.decorationDistance": "Decorations",
+  "tailwind.option.blockEntities.decorationDistance.tooltip": "Bells, lecterns, enchanting table books, items on campfires and shelves, decorated pots, suspicious sand and gravel and copper golem statues further away than this are not drawn.\nVanilla draws them up to 64 blocks.",
+  "tailwind.option.blockEntities.decorationDistance.special": "Vanilla (64)",
+
+  "tailwind.option.blockEntities.conduitDistance": "Conduits",
+  "tailwind.option.blockEntities.conduitDistance.tooltip": "Conduits further away than this are not drawn. Beacon beams, end portals and end gateways are never changed.",
+  "tailwind.option.blockEntities.conduitDistance.special": "Vanilla (64)",
+
+  "tailwind.option.blockEntities.frustumCulling": "Skip off-screen block entities",
+  "tailwind.option.blockEntities.frustumCulling.tooltip": "Chests, signs, banners and the like that are outside the screen are not drawn. Vanilla only checks whole 16x16x16 chunk sections, so a section at the edge of the screen draws everything in it.\nNot used when EntityCulling is installed (it does the same) or while an Iris shader pack is on (for shadows).",
+
+  "tailwind.stat.blockentities.distance_skipped": "Block entities skipped (distance)",
+  "tailwind.stat.blockentities.frustum_skipped": "Block entities skipped (off-screen)",
+  "tailwind.stat.blockentities.sign_text_skipped": "Signs drawn without text",
+  "tailwind.stat.blockentities.sign_back_skipped": "Hidden sign sides skipped"
+}

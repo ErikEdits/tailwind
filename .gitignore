@@ -1,0 +1,12 @@
+.gradle/
+build/
+run/
+run-*/
+out/
+dist/
+.idea/
+*.iml
+mcsrc/
+testing/results/
+__pycache__/
+*.log

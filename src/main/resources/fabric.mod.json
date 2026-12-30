@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "tailwind",
+  "version": "${version}",
+  "name": "Tailwind",
+  "description": "Client-side FPS mod: dropped items, entities, redstone, light updates and particles cost far less where you cannot tell the difference. Works on any server, nothing needed there.",
+  "authors": ["ErikEdits"],
+  "license": "MIT",
+  "icon": "assets/tailwind/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.erikedits.tailwind.Tailwind"],
+    "modmenu": ["com.erikedits.tailwind.ui.ModMenuEntry"],
+    "sodium:config_api_user": ["com.erikedits.tailwind.ui.SodiumOptionsEntry"]
+  },
+  "accessWidener": "tailwind.accesswidener",
+  "mixins": [
+    "tailwind.core.mixins.json",
+    "tailwind.entities.mixins.json",
+    "tailwind.detail.mixins.json",
+    "tailwind.items.mixins.json",
+    "tailwind.redstone.mixins.json",
+    "tailwind.blockentities.mixins.json",
+    "tailwind.particles.mixins.json",
+    "tailwind.baked.mixins.json",
+    "tailwind.clientwork.mixins.json",
+    "tailwind.ui.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "${minecraft}",
+    "java": ">=21"
+  },
+  "suggests": {
+    "sodium": "*"
+  }
+}

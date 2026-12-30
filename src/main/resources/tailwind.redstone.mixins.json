@@ -1,0 +1,31 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.erikedits.tailwind.mixin.redstone",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "com.erikedits.tailwind.mixin.TailwindMixinPlugin",
+  "client": [
+    "BlockChangeMixin",
+    "ClientLightMixin",
+    "DataLayerAccessor",
+    "LeverParticlesMixin",
+    "MovingBlockCacheMixin",
+    "MovingBlockTimeMixin",
+    "RedstoneTorchParticlesMixin",
+    "RedstoneWallTorchParticlesMixin",
+    "RedstoneWireParticlesMixin",
+    "RepeaterParticlesMixin",
+    "ServerLightMixin",
+    "compat_sodium.RenderSectionManagerMixin",
+    "compat_sodium.SodiumRenderSectionMixin",
+    "no_sodium.CompileSectionsMixin",
+    "no_sodium.RenderSectionMixin",
+    "no_sodium.ViewAreaMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

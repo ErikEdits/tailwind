@@ -1,0 +1,22 @@
+{
+  "_order": 2,
+  "_comment": "Huge farms: stronger limits for crowds, item piles, bubble columns and redstone; normal look close by. Keys are \"section.field\" as in config/tailwind.json; values are true/false, numbers or enum names. Applying a preset first puts every feature section back to its defaults, then sets the keys listed here; \"general.*\" settings are kept unless listed. Unknown keys are ignored (one log line).",
+  "entities.crowdMaxPerCell": 3,
+  "detail.farEquipmentDistance": 48,
+  "detail.farOverlayDistance": 48,
+  "detail.farSmallDetailDistance": 24,
+  "items.clumpLimit": 4,
+  "items.stackCopiesDistance": 12,
+  "items.flatDistance": 12,
+  "items.glintDistance": 16,
+  "particles.maxParticles": 4000,
+  "particles.bubbleCap": 300,
+  "particles.splashCap": 250,
+  "particles.dustCap": 300,
+  "particles.poofCap": 300,
+  "particles.breakCap": 300,
+  "redstone.particlePercent": 30,
+  "redstone.particleDistance": 16,
+  "clientWork.itemLightDistance": 12,
+  "redstone.clientLightDistance": 16
+}

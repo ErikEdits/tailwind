@@ -1,0 +1,37 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.erikedits.tailwind.mixin.baked",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "com.erikedits.tailwind.mixin.TailwindMixinPlugin",
+  "client": [
+    "AbstractSignRendererMixin",
+    "AtlasManagerMixin",
+    "BlockColorsAccessor",
+    "BlockColorsMixin",
+    "BlockEntityBakedMixin",
+    "BlockRenderDispatcherMixin",
+    "ChestBlockEntityMixin",
+    "EnderChestBlockEntityMixin",
+    "ItemBlockRenderTypesAccessor",
+    "LevelRendererInvoker",
+    "ModelBlockRendererMixin",
+    "ModelManagerMixin",
+    "MultiPlayerGameModeMixin",
+    "ShulkerBoxBlockEntityMixin",
+    "SpriteContentsAccessor",
+    "SpriteLoaderMixin",
+    "SpriteSourceListMixin",
+    "compat_fabric_renderer_indigo.AbstractTerrainRenderContextMixin",
+    "compat_fabric_renderer_indigo.TerrainRenderContextMixin",
+    "compat_sodium.AbstractBlockRenderContextMixin",
+    "compat_sodium.ChunkBuilderMeshingTaskMixin",
+    "no_sodium.SectionCompilerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

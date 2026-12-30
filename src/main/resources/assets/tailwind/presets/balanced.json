@@ -1,0 +1,4 @@
+{
+  "_order": 1,
+  "_comment": "The defaults: leave this file empty so Balanced always equals the defaults. Keys are \"section.field\" as in config/tailwind.json; values are true/false, numbers or enum names. Applying a preset first puts every feature section back to its defaults, then sets the keys listed here; \"general.*\" settings are kept unless listed. Unknown keys are ignored (one log line)."
+}

@@ -1,0 +1,28 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.erikedits.tailwind.mixin.clientwork",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "com.erikedits.tailwind.clientwork.ClientWorkMixinPlugin",
+  "client": [
+    "compat_lambdynlights_runtime.LambDynLightsMixin",
+    "probe.ProbeLevelRendererMixin",
+    "probe.ProbeMinecraftMixin",
+    "probe.ProbePacketMixin",
+    "probe.ProbePacketUtilsMixin",
+    "probe.ProbeSoundEngineMixin",
+    "sound.ChannelAccessMixin",
+    "sound.ChannelHandleAccessor",
+    "sound.SoundEngineMixin",
+    "tick.InterpolationHandlerMixin",
+    "tick.ItemEntityMixin",
+    "tick.no_lithium.ClientLevelCallbacksMixin",
+    "tick.no_lithium.EntityCollideMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

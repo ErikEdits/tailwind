@@ -1,0 +1,121 @@
+plugins {
+    id 'net.fabricmc.fabric-loom-remap' version '1.19.7'
+}
+
+version = project.mod_version
+group = project.mod_group
+
+base {
+    archivesName = "${project.mod_name}-fabric-${project.mc_version}"
+}
+
+repositories {
+    maven { url = 'https://maven.fabricmc.net/' }
+    exclusiveContent {
+        forRepository {
+            maven { name = 'Modrinth'; url = 'https://api.modrinth.com/maven' }
+        }
+        filter { includeGroup 'maven.modrinth' }
+    }
+    mavenCentral()
+}
+
+// Test builds: gradlew runClient -PfarmTest  (adds testing/java, see testing/README.md)
+def farmTest = project.hasProperty('farmTest')
+
+loom {
+    accessWidenerPath = file('src/main/resources/tailwind.accesswidener')
+    runs {
+        client {
+            // several hidden test clients can run at once, each in its own folder
+            runDir = (findProperty('runDir') ?: 'run').toString()
+            vmArgs "-Xmx${findProperty('clientXmx') ?: '3G'}"
+            // fixed offline name for server tests (the server needs online-mode off, the name must be op there)
+            if (findProperty('clientUser')) {
+                programArgs "--username", findProperty('clientUser').toString()
+            }
+        }
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.mc_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+
+    // Only compiled against for the compatibility code; Tailwind never needs these at runtime.
+    modCompileOnly "maven.modrinth:sodium:${project.sodium_version}"
+    modCompileOnly "maven.modrinth:iris:${project.iris_version}"
+    modCompileOnly "maven.modrinth:modmenu:${project.modmenu_version}"
+    modCompileOnly "maven.modrinth:entityculling:${project.entityculling_version}"
+    modCompileOnly "maven.modrinth:immediatelyfast:${project.immediatelyfast_version}"
+}
+
+// Optional mods for test clients: -Pwith=sodium,entityculling,...  (list in testing/runtime-mods.gradle)
+if (file('testing/runtime-mods.gradle').exists()) {
+    apply from: file('testing/runtime-mods.gradle')
+}
+
+sourceSets.main {
+    if (farmTest) {
+        java.srcDir 'testing/java'
+        resources.srcDir 'testing/resources'
+    }
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    withSourcesJar()
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.release = 21
+    it.options.encoding = 'UTF-8'
+}
+
+// ---- language files: every area keeps its own lang-src/<area>/<locale>.json, merged here
+def langOut = layout.buildDirectory.dir('generated/lang')
+tasks.register('mergeLang') {
+    def srcDir = file('lang-src')
+    inputs.dir srcDir
+    outputs.dir langOut
+    doLast {
+        def merged = [:]
+        def owner = [:]
+        srcDir.eachFileRecurse(groovy.io.FileType.FILES) { f ->
+            if (!f.name.endsWith('.json')) return
+            def locale = f.name - '.json'
+            def map = new groovy.json.JsonSlurper().parse(f, 'UTF-8')
+            def target = merged.computeIfAbsent(locale) { new TreeMap() }
+            map.each { k, v ->
+                def where = "${f.parentFile.name}/${f.name}"
+                if (target.containsKey(k)) {
+                    throw new GradleException("lang key ${k} is in ${owner[locale + k]} and ${where}")
+                }
+                target[k] = v
+                owner[locale + k] = where
+            }
+        }
+        def out = langOut.get().asFile
+        project.delete(out)
+        merged.each { locale, map ->
+            def file = new File(out, "assets/tailwind/lang/${locale}.json")
+            file.parentFile.mkdirs()
+            file.setText(groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(map)), 'UTF-8')
+        }
+    }
+}
+
+processResources {
+    dependsOn 'mergeLang'
+    from(langOut)
+    from(rootProject.file('LICENSE'))
+    def props = [version: project.version, minecraft: project.mc_version, farmTest: farmTest]
+    inputs.properties props
+    filesMatching('fabric.mod.json') {
+        expand props
+        if (farmTest) {
+            filter { line -> line.replace('"tailwind.ui.mixins.json"', '"tailwind.ui.mixins.json",\n    "tailwind.test.mixins.json"') }
+        }
+    }
+}

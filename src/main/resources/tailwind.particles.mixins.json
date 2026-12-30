@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.erikedits.tailwind.mixin.particles",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "com.erikedits.tailwind.mixin.TailwindMixinPlugin",
+  "client": [
+    "ClientChunkCacheParticleMixin",
+    "ClientLevelParticleMixin",
+    "LevelChunkParticleMixin",
+    "ParticleEngineAccessor",
+    "ParticleEngineMixin",
+    "ParticleGroupMixin",
+    "ParticleMixin",
+    "ParticleTypeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
