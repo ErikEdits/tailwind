@@ -12,6 +12,9 @@ Tailwind was called FarmFPS before its first public release; it takes over the s
   use the normally shaded variant (not yet tested with a real shader pack).
 - Everything can be switched off: the master switch (F7), every section and every single option.
 
+The **[wiki](https://github.com/ErikEdits/tailwind/wiki)** explains installation, every setting with its default and
+range, the presets, compatibility with other mods, and has an FAQ.
+
 ## Results
 
 Measured with 1.0.0. 1.1.0 adds the far-light and item-light settings: in the same farm test with the mods listed
