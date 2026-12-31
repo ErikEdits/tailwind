@@ -81,6 +81,12 @@ Every one of these has its own option, and the *Vanilla-like* preset turns all o
 `gradlew build` (Java 21) makes `build/libs/Tailwind-fabric-1.21.11-<version>.jar`. The in-game test harness and the
 benchmarks are not part of the public repository.
 
+## Support
+
+[![Support me on PayPal](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/donate/paypal-singular_vector.svg)](https://paypal.me/ErikMuks)
+
+Want to support Tailwind? You can send a tip via [PayPal](https://paypal.me/ErikMuks).
+
 ## Community
 
 [![Chat with us on Discord](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/social/discord-plural_vector.svg)](https://discord.gg/tFHFnRKG2f)
